@@ -1,3 +1,4 @@
+__NOTOC__
 {| style="width:95%; border:2px solid #CEECF2; margin:3px; padding:20px; border-radius:5px; -moz-border-radius:5px; border-radius:5px; -webkit-border-radius:5px; -khtml-border-radius:5px; -icab-border-radius:10px;"
 ! style="font-size:28px" | コルサレスWikiへようこそ！
 |-
