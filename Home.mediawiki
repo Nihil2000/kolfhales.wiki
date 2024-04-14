@@ -1,8 +1,8 @@
 __NOTOC__
 {| style="width:95%; border:2px solid #CEECF2; margin:3px; padding:20px; border-radius:5px; -moz-border-radius:5px; border-radius:5px; -webkit-border-radius:5px; -khtml-border-radius:5px; -icab-border-radius:10px;"
-! style="font-size:28px" | {{SITENAME}}へようこそ！
+! style="font-size:28px" | コルサレスWikiへようこそ！
 |-
-| 当Wikiは2022年から制作されている和製人工言語「ネサルゼルデ語」、および関連情報について解説するWikiです。言語の文法や仕様、例文などを記載していきます。
+| 当Wikiは架空世界コルサレスに関して解説するWikiです。
 |-
 ! style="vertical-align:top" |<table width="100%" style="border-bottom:1px solid #CEECF2"><tr><td style="font-size:130%;font-weight:bold;">カテゴリ別に読む</td></tr></table>
 |-
