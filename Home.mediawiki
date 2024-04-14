@@ -1,8 +1,8 @@
 __NOTOC__
 {| style="width:95%; border:2px solid #CEECF2; margin:3px; padding:20px; border-radius:5px; -moz-border-radius:5px; border-radius:5px; -webkit-border-radius:5px; -khtml-border-radius:5px; -icab-border-radius:10px;"
-! style="font-size:28px" | コルサレスWikiへようこそ！
+! style="font-size:28px" | {{SITENAME}}へようこそ！
 |-
-| 当WikiはNihilの創作する架空世界「コルサレス」を解説するWikiです。
+| 当Wikiは2022年から制作されている和製人工言語「ネサルゼルデ語」、および関連情報について解説するWikiです。言語の文法や仕様、例文などを記載していきます。
 |-
 ! style="vertical-align:top" |<table width="100%" style="border-bottom:1px solid #CEECF2"><tr><td style="font-size:130%;font-weight:bold;">カテゴリ別に読む</td></tr></table>
 |-
@@ -32,8 +32,11 @@ __NOTOC__
 |-
 ! style="vertical-align:top" |<table width="100%" style="border-bottom:1px solid #CEECF2"><tr><td style="font-size:130%;font-weight:bold;">関連サイト</td></tr></table>
 |-
-| style="text-align:center" | [http://zpdic.ziphil.com/dictionary/nethalzerde ネサルゼルデ語辞書（ZpDic）]
-| style="text-align:center" | [https://nihil2000.github.io/ Nihilのホームページ（Github Pages）]
+| style="text-align:center" | *[http://zpdic.ziphil.com/dictionary/nethalzerde ネサルゼルデ語辞書（ZpDic）]
+*[https://nihil2000.github.io/ Nihilのホームページ（Github Pages）]
 |}
 
+最終更新日{{REVISIONYEAR:メインページ}}年{{REVISIONMONTH1:メインページ}}月{{REVISIONDAY:メインページ}}日'''
+
 {{DEFAULTSORT:めいんへえし}}
+[[Category:ネサルゼルデWiki]]
